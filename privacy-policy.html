@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrivateIPTV privacy policy</title>
+<style>
+:root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #20242c; background: #f5f6f8; }
+body { margin: 0; padding: 2rem 1rem; line-height: 1.65; }
+main { box-sizing: border-box; max-width: 50rem; margin: 0 auto; padding: 2.5rem clamp(1.25rem, 5vw, 3.5rem); background: #fff; border: 1px solid #e5e7eb; border-radius: 0.75rem; }
+h1, h2 { line-height: 1.25; color: #191d24; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.35rem); margin-top: 0; }
+h2 { margin-top: 2rem; font-size: 1.3rem; }
+p, li { max-width: 72ch; }
+li { margin: 0.35rem 0; }
+@media (max-width: 480px) { body { padding: 0.5rem; } main { padding: 1.5rem 1rem; border-radius: 0.5rem; } }
+</style>
+</head>
+<body><main>
+<h1>PrivateIPTV privacy policy</h1>
+<p>Last updated: 9 December 2026</p>
+<p>PrivateIPTV is a player for an IPTV service you already have. It ships with no
+channels, no accounts and no content of its own. This page says what the app
+keeps, what it sends, and what it does not do.</p>
+<h2>What you type, and where it stays</h2>
+<p>To use the app you enter the details your provider gave you: a playlist link, or
+a server address with a username and password. That is the only personal
+information the app ever handles.</p>
+<p>Those details are stored on your phone, encrypted with AES-GCM under a key that
+Android&#x27;s Keystore holds and does not let out of the phone, so a copy of the
+app&#x27;s files is not readable on another device. The app also stores what you have
+watched and where you stopped, your favourites, your reminders, and the names you
+gave your playlists, in the same encrypted store.</p>
+<p>None of this goes to us. There is no account, no sign-in, and no server of ours
+anywhere in this app: we could not read your details if we wanted to, because
+they are never sent to anything we run.</p>
+<h2>What the app sends, and to whom</h2>
+<p>The app talks to three kinds of address, and only these:</p>
+<ul>
+<li><strong>Your provider&#x27;s server.</strong> Everything about your channels comes from it: the
+  playlist, the channel list, the programme guide, and the poster and logo
+  images. The requests carry your provider credentials, because that is how the
+  provider knows the request is yours. They go to the address you entered, and
+  to wherever that address redirects.</li>
+<li><strong>The image addresses in your playlist.</strong> Poster and channel images are loaded
+  from whatever address your playlist gives for them, which is usually your
+  provider but can be another server your provider chose.</li>
+<li><strong>The update check.</strong> Once a day at most, when the app starts, it asks a public
+  file on GitHub whether a newer version exists. That request carries no
+  identifier, no account and nothing about your playlists. Like any web request
+  it carries your IP address, and the user-agent string of the network library
+  the app is built with; there is nothing else in it.</li>
+</ul>
+<p>If your provider&#x27;s address starts with <code>http://</code> rather than <code>https://</code>, the
+traffic between the app and that server, including the credentials in it, is not
+encrypted. That is the provider&#x27;s choice, not the app&#x27;s, and the app does not
+change it or warn you about it.</p>
+<h2>Backup files you make yourself</h2>
+<p>The app can write a backup file to a place you choose, through Android&#x27;s own file
+picker, and read one back.</p>
+<p>You choose a passphrase when the file is made, and the file is encrypted with a
+key derived from that passphrase: AES-256-GCM, with the key stretched by
+PBKDF2-HMAC-SHA256 over 600,000 rounds and a random salt for every file. Without
+the passphrase the file cannot be opened, not by anyone who finds it and not by
+us. The passphrase is not stored on your phone and not anywhere else.</p>
+<p>The cost, said plainly: <strong>if you forget the passphrase, the file is gone.</strong> There
+is no recovery, no hint and no reset, and nobody at PrivateIPTV can open it for
+you. Choose a passphrase you will still know on the day you need the file.</p>
+<p>The file holds your playlists with their addresses, usernames and passwords, your
+favourites and your watch history. Encrypted, none of that is readable without
+the passphrase, and the same file restores on any phone running this app, which
+is the point of a backup.</p>
+<p>A backup file written by an earlier version of this app, before the passphrase
+was introduced, is plain text and this version still reads it: anyone who opens
+it can read your logins. If you still have one, delete it once you have made an
+encrypted copy. The app reads and writes only the file you pick; it has no access
+to anything else in your storage.</p>
+<h2>What the app does not do</h2>
+<ul>
+<li>No account, no sign-in, no profile.</li>
+<li>No analytics, no crash reporting, no usage statistics.</li>
+<li>No advertising, and no advertising identifier.</li>
+<li>No access to your location, contacts, calendar, photos, camera, microphone or
+  phone calls.</li>
+<li>No selling or sharing of anything, because there is nothing to sell or share.</li>
+</ul>
+<p>The app schedules its own notifications on your phone for programme reminders.
+Nothing is pushed to you from a server.</p>
+<h2>Android&#x27;s automatic backup</h2>
+<p>This version of the app turns off Android&#x27;s automatic backup, so Android does not
+copy the app&#x27;s data into your Google backup. Every earlier version left it on, so
+a phone that has run one of them may hold a copy of that data in its device
+backup. Even then the copy is encrypted under a key held in the Android Keystore,
+which is never part of a backup, so the copy is not readable on another phone.</p>
+<h2>If advertising is ever added</h2>
+<p>There is none today. If it is ever added, this page will say what it collects
+before any version that carries it is released, and the app will say so too.</p>
+<h2>Children</h2>
+<p>The app has no accounts and collects nothing about anyone, so it collects nothing
+about children either. The content you watch is chosen by you and supplied by
+your provider.</p>
+<h2>Deleting your data</h2>
+<p>Everything the app holds is on your phone and nowhere else.</p>
+<ul>
+<li>To clear it: Android Settings, Apps, PrivateIPTV, Storage, Clear data. This
+  removes your playlists, credentials, watch history, favourites and reminders.</li>
+<li>To remove it entirely: uninstall the app. Uninstalling also destroys the
+  Keystore key, so any copy of the data that exists elsewhere becomes unreadable.</li>
+</ul>
+<p>There is no account to delete and nothing to ask us to remove, because we hold
+nothing.</p>
+<h2>Your provider</h2>
+<p>Your provider is a separate service with its own terms and its own privacy
+policy. The app only talks to it on your behalf; what the provider records about
+your requests is between you and them.</p>
+<h2>Changes to this page</h2>
+<p>If what the app does changes, this page changes first and the date at the top
+moves with it.</p>
+<h2>Contact</h2>
+<p>a.elbanna.dev@gmail.com</p>
+</main></body>
+</html>
